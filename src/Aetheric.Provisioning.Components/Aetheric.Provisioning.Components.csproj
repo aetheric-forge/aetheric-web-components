@@ -12,4 +12,6 @@
     <ProjectReference Include="../../runtime/src/Provisioning/Aetheric.Provisioning.Registry/Aetheric.Provisioning.Registry.csproj" />
   </ItemGroup>
   <ItemGroup><PackageReference Include="Microsoft.AspNetCore.Authentication.OpenIdConnect" Version="10.0.12" /></ItemGroup>
+  <!-- Pin the audited transitive crypto dependency to its security servicing release. -->
+  <ItemGroup><PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" /></ItemGroup>
 </Project>
