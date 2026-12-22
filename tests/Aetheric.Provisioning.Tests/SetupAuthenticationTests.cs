@@ -248,6 +248,7 @@ public sealed class SetupAuthenticationTests
             }
             else builder.Services.AddSingleton<ISetupRegistryClients, SetupRegistryClients>();
             builder.Services.AddScoped<SetupBootstrap>();
+            builder.Services.AddSingleton<ISetupClientVerifier, SetupClientVerifier>();
             builder.Services.AddScoped<BootstrapConnection>();
             builder.Services.AddRazorComponents().AddInteractiveServerComponents();
             var signIn = new AdministratorSignInConfiguration(host.Configuration, true);
